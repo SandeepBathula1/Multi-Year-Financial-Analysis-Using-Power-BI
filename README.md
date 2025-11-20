@@ -19,29 +19,29 @@ How do operational, investing, and financing activities evolve over time?
 
 ## 📂 Dataset Details
 
-Dataset Name: Financial Statement Dataset
-Source: Kaggle
-Format: CSV (uploaded to Power BI)
+#### Dataset Name: Financial Statement Dataset
+#### Source: Kaggle
+#### Format: CSV (uploaded to Power BI)
 
-Included Datasets (6 files)
+### Included Datasets (6 files)
 
-incomeStatementHistory_annually.csv
+- incomeStatementHistory_annually.csv
 
-incomeStatementHistory_quarterly.csv
+- incomeStatementHistory_quarterly.csv
 
-balanceSheetHistory_annually.csv
+- balanceSheetHistory_annually.csv
 
-balanceSheetHistory_quarterly.csv
+- balanceSheetHistory_quarterly.csv
 
-cashflowStatement_annually.csv
+- cashflowStatement_annually.csv
 
-cashflowStatement_quarterly.csv
+- cashflowStatement_quarterly.csv
 
 Dataset Size
 
-Total Records: ~10,000 combined
+- Total Records: ~10,000 combined
 
-Columns per file: 20–30 (Revenue, Net Income, Assets, Liabilities, Cash Flow, etc.)
+- Columns per file: 20–30 (Revenue, Net Income, Assets, Liabilities, Cash Flow, etc.)
 
 ## 🔧 Data Preparation Steps
 
@@ -56,19 +56,19 @@ Data cleaning & transformation performed inside Power BI:
 
 Gross Margin %
 
-Operating Income
+- Operating Income
 
-Free Cash Flow (FCF)
+- Free Cash Flow (FCF)
 
-Debt-to-Equity Ratio
+- Debt-to-Equity Ratio
 
 ✔ Built a Star Schema Model including:
 
-Date Table
+- Date Table
 
-Stock Table
+- Stock Table
 
-Financial Fact Tables
+- Financial Fact Tables
 
 ✔ Validated calculations for accuracy across all dashboards
 
@@ -76,17 +76,17 @@ Financial Fact Tables
 
 Dimension Tables:
 
-Date Table
+- Date Table
 
-Stock Table
+- Stock Table
 
-Fact Tables:
+- Fact Tables:
 
-Income Statement
+- Income Statement
 
-Balance Sheet
+- Balance Sheet
 
-Cash Flow Statement
+- Cash Flow Statement
 
 This model ensures clean one-to-many relationships and accurate time-series analysis.
 
@@ -95,17 +95,17 @@ This model ensures clean one-to-many relationships and accurate time-series anal
 
 Visuals Used:
 
-Bar chart – Top Companies by Net Income
+- Bar chart – Top Companies by Net Income
 
-Combo chart – Total Assets vs Liabilities
+- Combo chart – Total Assets vs Liabilities
 
-Line chart – Cash & Equivalents
+- Line chart – Cash & Equivalents
 
-Line chart – Retained Earnings Trend
+- Line chart – Retained Earnings Trend
 
-Column chart – Revenue by Year & Company
+- Column chart – Revenue by Year & Company
 
-KPI Cards – Revenue, Net Income, Assets, Liabilities, YoY Growth
+- KPI Cards – Revenue, Net Income, Assets, Liabilities, YoY Growth
 
 Purpose:
 Provides a complete overview of profitability, revenue trend, and financial stability.
@@ -114,17 +114,17 @@ Provides a complete overview of profitability, revenue trend, and financial stab
 
 Visuals Used:
 
-Heatmap – Gross Profit Margin %
+- Heatmap – Gross Profit Margin %
 
-Column chart – Operating Income
+- Column chart – Operating Income
 
-Scatter plot – Revenue vs Net Income
+- Scatter plot – Revenue vs Net Income
 
-Treemap – Cost of Revenue by Company
+- Treemap – Cost of Revenue by Company
 
-Table – Loss-making companies
+- Table – Loss-making companies
 
-Slicers – Stock, Year
+- Slicers – Stock, Year
 
 Purpose:
 Helps analyze profit margins, operational efficiency, and cost structure.
@@ -133,15 +133,15 @@ Helps analyze profit margins, operational efficiency, and cost structure.
 
 Visuals Used:
 
-Horizontal bar – Operating Cash Flow Ranking
+- Horizontal bar – Operating Cash Flow Ranking
 
-Table – Negative FCF companies with highlights
+- Table – Negative FCF companies with highlights
 
-Area chart – Capital Expenditure Trends
+- Area chart – Capital Expenditure Trends
 
-Clustered bar – Operating vs Investing vs Financing CF
+- Clustered bar – Operating vs Investing vs Financing CF
 
-Cards – OpCF, InvCF, FinCF, CapEx, FCF
+- Cards – OpCF, InvCF, FinCF, CapEx, FCF
 
 Purpose:
 Shows liquidity, cash generation ability, and long-term sustainability of companies.
@@ -150,42 +150,42 @@ Shows liquidity, cash generation ability, and long-term sustainability of compan
 
 Visuals Used:
 
-Line chart – Growth consistency (Revenue, Net Income, Assets)
+- Line chart – Growth consistency (Revenue, Net Income, Assets)
 
-Bar chart – Net Income Leaders
+- Bar chart – Net Income Leaders
 
-Gauge – Gross Profit Margin %
+- Gauge – Gross Profit Margin %
 
-Column chart – Revenue Growth YoY
+- Column chart – Revenue Growth YoY
 
-Donut chart – EndDate Distribution
+- Donut chart – EndDate Distribution
 
-KPI Cards – Revenue, Assets, Net Income YoY %, Growth YoY
+- KPI Cards – Revenue, Assets, Net Income YoY %, Growth YoY
 
 Purpose:
 Compare companies over time and identify top performers vs underperformers.
 
 ## 🎯 Key Insights
 
-Companies like AAPL, MSFT, JPM show strong growth and consistent profitability.
+- Companies like AAPL, MSFT, JPM show strong growth and consistent profitability.
 
-Several firms show weak Free Cash Flow, signaling potential liquidity concerns.
+- Several firms show weak Free Cash Flow, signaling potential liquidity concerns.
 
-Debt-to-Equity ratios indicate which firms are financially at risk.
+- Debt-to-Equity ratios indicate which firms are financially at risk.
 
-Operating cash flow patterns reveal long-term financial stability.
+- Operating cash flow patterns reveal long-term financial stability.
 
 ## 🚀 Applications
 
 This dashboard is useful for:
 
-⭐ Investors & Portfolio Managers
+- ⭐ Investors & Portfolio Managers
 
-⭐ Financial Analysts
+- ⭐ Financial Analysts
 
-⭐ Corporate Strategy Teams
+- ⭐ Corporate Strategy Teams
 
-⭐ Management & Decision Makers
+- ⭐ Management & Decision Makers
 
 Use cases include:
 
@@ -205,13 +205,13 @@ Documentation: README.md (this file)
 
 ## 💡 How to Use
 
-Download the .pbix file
+- Download the .pbix file
 
-Open it in Power BI Desktop
+- Open it in Power BI Desktop
 
-Refresh the data (if needed)
+- Refresh the data (if needed)
 
-Explore dashboards using filters and slicers
+- Explore dashboards using filters and slicers
 
 ## 👍 Conclusion
 
