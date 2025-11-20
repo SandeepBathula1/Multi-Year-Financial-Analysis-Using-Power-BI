@@ -1,11 +1,11 @@
 # Multi-Year-Financial-Analysis-Using-Power-BI
 A comprehensive Power BI project designed to analyze multi-year financial data from Income Statements, Balance Sheets, and Cash Flow reports. This dashboard transforms raw financial records into actionable insights, helping decision-makers evaluate profitability, liquidity, financial health, and long-term growth of companies.
 
-📝 Project Overview
+## 📝 Project Overview
 
 This project consolidates financial data from six datasets (annual & quarterly) and builds an end-to-end analytical system using Power BI. It includes interactive dashboards, custom DAX calculations, a clean star schema model, and in-depth KPIs for evaluating company-level financial performance.
 
-- The solution enables users to answer key questions like:
+The solution enables users to answer key questions like:
 
 Which companies generate the highest revenue and net income?
 
@@ -17,7 +17,7 @@ Which companies show consistent financial growth?
 
 How do operational, investing, and financing activities evolve over time?
 
-📂 Dataset Details
+## 📂 Dataset Details
 
 Dataset Name: Financial Statement Dataset
 Source: Kaggle
@@ -43,7 +43,7 @@ Total Records: ~10,000 combined
 
 Columns per file: 20–30 (Revenue, Net Income, Assets, Liabilities, Cash Flow, etc.)
 
-🔧 Data Preparation Steps
+## 🔧 Data Preparation Steps
 
 Data cleaning & transformation performed inside Power BI:
 
@@ -72,7 +72,7 @@ Financial Fact Tables
 
 ✔ Validated calculations for accuracy across all dashboards
 
-🧩 Data Model (Star Schema)
+## 🧩 Data Model (Star Schema)
 
 Dimension Tables:
 
@@ -90,8 +90,8 @@ Cash Flow Statement
 
 This model ensures clean one-to-many relationships and accurate time-series analysis.
 
-📈 Dashboards & Features
-1️⃣ Financial Performance Dashboard
+## 📈 Dashboards & Features
+### 1️⃣ Financial Performance Dashboard
 
 Visuals Used:
 
@@ -110,7 +110,7 @@ KPI Cards – Revenue, Net Income, Assets, Liabilities, YoY Growth
 Purpose:
 Provides a complete overview of profitability, revenue trend, and financial stability.
 
-2️⃣ Income Statement Analysis Dashboard
+### 2️⃣ Income Statement Analysis Dashboard
 
 Visuals Used:
 
@@ -129,7 +129,7 @@ Slicers – Stock, Year
 Purpose:
 Helps analyze profit margins, operational efficiency, and cost structure.
 
-3️⃣ Cash Flow Analysis Dashboard
+### 3️⃣ Cash Flow Analysis Dashboard
 
 Visuals Used:
 
@@ -146,7 +146,7 @@ Cards – OpCF, InvCF, FinCF, CapEx, FCF
 Purpose:
 Shows liquidity, cash generation ability, and long-term sustainability of companies.
 
-4️⃣ KPI & Comparative Analysis Dashboard
+### 4️⃣ KPI & Comparative Analysis Dashboard
 
 Visuals Used:
 
@@ -165,7 +165,7 @@ KPI Cards – Revenue, Assets, Net Income YoY %, Growth YoY
 Purpose:
 Compare companies over time and identify top performers vs underperformers.
 
-🎯 Key Insights
+## 🎯 Key Insights
 
 Companies like AAPL, MSFT, JPM show strong growth and consistent profitability.
 
@@ -175,7 +175,7 @@ Debt-to-Equity ratios indicate which firms are financially at risk.
 
 Operating cash flow patterns reveal long-term financial stability.
 
-🚀 Applications
+## 🚀 Applications
 
 This dashboard is useful for:
 
@@ -195,7 +195,7 @@ Use cases include:
 ✔ Industry-level benchmarking
 ✔ Detecting financial risks early
 
-📄 Project Files
+## 📄 Project Files
 
 Power BI File: Financial Data analysis power bi project.pbix
 
@@ -203,7 +203,7 @@ Presentation: Financial Data Analysis.pptx
 
 Documentation: README.md (this file)
 
-💡 How to Use
+## 💡 How to Use
 
 Download the .pbix file
 
@@ -213,7 +213,7 @@ Refresh the data (if needed)
 
 Explore dashboards using filters and slicers
 
-👍 Conclusion
+## 👍 Conclusion
 
 This Power BI project successfully transforms raw financial data into interactive dashboards that help analyze revenue, profitability, cash flow, and overall financial structure.
 The insights support better investment decisions and business strategy.
