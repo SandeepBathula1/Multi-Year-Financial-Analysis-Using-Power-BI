@@ -5,7 +5,7 @@ A comprehensive Power BI project designed to analyze multi-year financial data f
 
 This project consolidates financial data from six datasets (annual & quarterly) and builds an end-to-end analytical system using Power BI. It includes interactive dashboards, custom DAX calculations, a clean star schema model, and in-depth KPIs for evaluating company-level financial performance.
 
-The solution enables users to answer key questions like:
+- The solution enables users to answer key questions like:
 
 Which companies generate the highest revenue and net income?
 
